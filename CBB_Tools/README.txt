@@ -4,7 +4,7 @@ Every CBB tool for Nuke in one folder. Made by Mark Gordon, couldbebetter.art
 WHAT'S IN IT
 CBB_Crucible            checks a finished comp for technical mistakes
 CBB_LensChroma          matches the chromatic aberration in your plate
-CBB_Mattes              makes mattes for the colourist while you comp
+CBB_Mattes              builds and manages consistent DI mattes across your show
 CBB_Mattes_Supervisor   where a supervisor keeps a show's matte list
 
 Each folder has its own README. For how they work, see couldbebetter.art
