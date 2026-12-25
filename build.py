@@ -4,7 +4,7 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))
 with zipfile.ZipFile("release/CBB_Tools.zip", "w", zipfile.ZIP_DEFLATED) as out:
     for name in sorted(os.listdir("CBB_Tools")):
         out.write("CBB_Tools/" + name)
-    for tool in ("CBB_Crucible", "CBB_LensChroma", "CBB_Mattes"):
+    for tool in ("CBB_Crucible", "CBB_LensChroma", "CBB_Mattes", "CBB_Buddy"):
         if len(sys.argv) > 1:
             data = open("%s/%s.zip" % (sys.argv[1], tool), "rb").read()
         else:

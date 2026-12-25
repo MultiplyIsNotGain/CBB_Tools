@@ -6,9 +6,10 @@ Every CBB tool for Nuke in one folder, with one install. Made by Mark Gordon, [c
 
 - [CBB_Crucible](https://github.com/MultiplyIsNotGain/CBB_Crucible) v1.5 checks a finished comp for technical mistakes, and its mattes.
 - [CBB_LensChroma](https://github.com/MultiplyIsNotGain/CBB_LensChroma) v4.1 matches the chromatic aberration in your plate.
-- [CBB_Mattes](https://github.com/MultiplyIsNotGain/CBB_Mattes) v0.11.1 builds and manages consistent DI mattes across your show. It's an early version.
+- [CBB_Mattes](https://github.com/MultiplyIsNotGain/CBB_Mattes) v0.11.2 builds and manages consistent DI mattes across your show. It's an early version.
+- [CBB_Buddy](https://github.com/MultiplyIsNotGain/CBB_Buddy) v0.1 looks after your script: precomps, tidying, clean-up and finding slow nodes. It's an early version.
 
-For Nuke 17 and above. CBB_Mattes has only been tested in Nuke Indie 17.1 on Windows.
+For Nuke 17 and above. CBB_Mattes and CBB_Buddy have only been tested in Nuke Indie 17.1 on Windows.
 
 ## Install
 
