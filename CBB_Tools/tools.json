@@ -1,0 +1,8 @@
+[
+ {"name": "CBB_Crucible", "what": "checks a finished comp for technical mistakes"},
+ {"name": "CBB_LensChroma", "what": "matches the chromatic aberration in your plate"},
+ {"name": "CBB_Mattes", "what": "consistent DI mattes across your show"},
+ {"name": "CBB_Buddy", "what": "looks after your script: precomps, tidying, slow nodes"},
+ {"name": "CBB_MuzzleSmith", "what": "muzzle flashes that follow the gun in your shot"},
+ {"name": "CBB_Outline", "what": "type a word, get a matte for the whole shot", "windows": true, "terms": "https://couldbebetter.art/#outline-licences"}
+]
